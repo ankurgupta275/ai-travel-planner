@@ -2,6 +2,12 @@
 
 An AI-powered travel itinerary generator built as a learning project to explore **vibe coding** — the practice of building real, working apps primarily through natural-language prompting with AI assistance.
 
+## 🚀 Try It Live
+
+**[https://ai-travel-planner-umber.vercel.app](https://ai-travel-planner-umber.vercel.app)**
+
+Just open the link, enter a destination and travel dates, choose your budget and traveler type, and let AI generate your itinerary instantly.
+
 ## What It Does
 
 Enter a destination, travel dates, budget level, and traveler type, and the app produces a complete, personalised day-by-day itinerary — rendered alongside an interactive map.
@@ -39,31 +45,24 @@ This project was built to get hands-on with:
 | Styling | Tailwind CSS |
 | Deployment | Vercel-ready |
 
-## Getting Started
+## Local Development
 
-### 1. Clone & install
+To run this project locally:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-travel-planner.git
+git clone https://github.com/ankurgupta275/ai-travel-planner.git
 cd ai-travel-planner
 npm install
-```
-
-### 2. Configure API keys
-
-```bash
 cp .env.example .env.local
 ```
 
-Edit `.env.local` and fill in:
+Then fill in `.env.local` with your API keys:
 
 | Variable | Where to get it |
 |---|---|
 | `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/app/apikey) |
 | `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` | [Google Cloud Console](https://console.cloud.google.com/apis/credentials) — enable **Maps JavaScript API** and **Places API** |
-| `NEXT_PUBLIC_GOOGLE_MAPS_MAP_ID` | Use `DEMO_MAP_ID` for local dev; create a real Map ID for production |
-
-### 3. Run locally
+| `NEXT_PUBLIC_GOOGLE_MAPS_MAP_ID` | Use `DEMO_MAP_ID` for local dev |
 
 ```bash
 npm run dev
